@@ -1,0 +1,44 @@
+body { text-align: center; background-color : #F0E1B1; } 
+
+.container { background-color: #FAEFC8; width: 40%; margin: 30px auto; padding: 10px; font-size: 1.2rem; }
+
+input {
+  padding: 5px;
+}
+
+#email {
+  width: 30%;
+}
+
+select {
+  padding: 5px;
+}
+
+
+ #position { display: block; margin: 15px auto; }
+
+ #message {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+ 
+  fieldset { width: 50%; margin: 20px auto; padding: 15px; }
+  
+   textarea { margin: 20px auto 0; font-size: 1.1rem }
+   
+    input:focus,textarea:focus { border-color: gray; } 
+    
+    input:invalid,select:invalid,textarea:invalid { border-color: red; } 
+    
+    input:valid,select:valid,textarea:valid { border-color: green; }
+    
+ button {
+ cursor:pointer; background-color: green; color: white; border-radius: 7px; font-size:1.1rem; display: block; margin: 20px auto }
+    
+ button:hover { background-color: lightblue; color: black; }
+ 
+.radio-group input[type="radio"]:checked { accent-color: green; border-color: green; background-color: black; box-shadow: 0 2px 4px grey; }
+ 
+.radio-group input[type="radio"]:checked + label { color: green; }
